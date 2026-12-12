@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Храм преподобного Пимена Великого в Новых Воротниках — Храм прп. Пимена Великого",
+      "hasCanvas": false,
+      "bodyTextLen": 2033,
+      "bodyTextHash": "2880db2a8bb8e9fdd93e1c6ab6ed7248e342d44440062c317926095b4a12cc20",
+      "bodyTextPrefix": "Храм прп. Пимена Великого в Новых Воротниках Расписание Новости ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Храм преподобного Пимена Великого в Новых Воротниках — Храм прп. Пимена Великого",
+      "hasCanvas": false,
+      "bodyTextLen": 1969,
+      "bodyTextHash": "d9c0a40db6b184a0ca881577c7848366bd61d940c536cd205068f1415196eff6",
+      "bodyTextPrefix": "Храм прп. Пимена Великого в Новых Воротниках МОСКВА · НОВОВОРОТН",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
